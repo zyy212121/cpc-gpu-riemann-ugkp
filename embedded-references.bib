@@ -1,0 +1,1304 @@
+
+@article{CundallStrack1979DEM,
+  author    = {Cundall, Peter A. and Strack, Otto D. L.},
+  title     = {A Discrete Numerical Model for Granular Assemblies},
+  journal   = {G{\'e}otechnique},
+  year      = {1979},
+  volume    = {29},
+  number    = {1},
+  pages     = {47--65},
+  doi       = {10.1680/geot.1979.29.1.47},
+  url       = {https://doi.org/10.1680/geot.1979.29.1.47},
+  issn      = {0016-8505},
+  publisher = {Emerald Publishing},
+  keywords  = {discrete element method, granular media, particle contact, numerical method},
+  abstract  = {This foundational work formulates the discrete element method for assemblies of interacting particles. Individual translational and rotational motions are advanced from contact forces, establishing the particle-resolved contact mechanics later used by DEM and CFD--DEM. It provides the historical baseline for distinguishing pairwise contact dynamics from cell-conditioned kinetic relaxation in GKP-type methods.}
+}
+
+@article{Tsuji1993CFDDEM,
+  author    = {Tsuji, Yutaka and Kawaguchi, Toshihiro and Tanaka, Toshitsugu},
+  title     = {Discrete Particle Simulation of Two-Dimensional Fluidized Bed},
+  journal   = {Powder Technology},
+  year      = {1993},
+  volume    = {77},
+  number    = {1},
+  pages     = {79--87},
+  doi       = {10.1016/0032-5910(93)85010-7},
+  url       = {https://doi.org/10.1016/0032-5910(93)85010-7},
+  issn      = {0032-5910},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, fluidized bed, gas-solid flow, Euler-Lagrange coupling},
+  abstract  = {The paper presents an early coupled fluid--particle simulation of a two-dimensional fluidized bed. The gas is treated as a continuum while particle trajectories and collisions are resolved discretely, with interphase momentum exchange linking both descriptions. It is a standard reference for the physical and algorithmic origin of CFD--DEM gas--solid coupling.}
+}
+
+@article{AndrewsORourke1996MPPIC,
+  author    = {Andrews, M. J. and O'Rourke, P. J.},
+  title     = {The Multiphase Particle-in-Cell ({MP-PIC}) Method for Dense Particulate Flows},
+  journal   = {International Journal of Multiphase Flow},
+  year      = {1996},
+  volume    = {22},
+  number    = {2},
+  pages     = {379--402},
+  doi       = {10.1016/0301-9322(95)00072-0},
+  url       = {https://doi.org/10.1016/0301-9322(95)00072-0},
+  issn      = {0301-9322},
+  publisher = {Elsevier},
+  keywords  = {MP-PIC, dense particulate flow, particle stress, particle-cell coupling},
+  abstract  = {This work introduces the MP-PIC formulation for dense particulate flows. Computational parcels represent many physical particles, while cell-scale particle volume fraction and stress closures account for dense-phase effects without resolving every binary contact. The method is a key precursor for parcel methods whose evolution repeatedly exchanges statistics and forces between particles and Eulerian cells.}
+}
+
+@article{Snider2001MPPIC,
+  author    = {Snider, Dale M.},
+  title     = {An Incompressible Three-Dimensional Multiphase Particle-in-Cell Model for Dense Particle Flows},
+  journal   = {Journal of Computational Physics},
+  year      = {2001},
+  volume    = {170},
+  number    = {2},
+  pages     = {523--549},
+  doi       = {10.1006/jcph.2001.6747},
+  url       = {https://doi.org/10.1006/jcph.2001.6747},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {MP-PIC, dense particles, three-dimensional flow, Euler-Lagrange method},
+  abstract  = {The paper develops a three-dimensional incompressible MP-PIC model for dense particle flows. Particle parcels are advanced in a continuum carrier phase while cell-based solids quantities and particle stress provide collective dense-phase effects. It establishes a widely used numerical framework in which particle-to-cell projection and cell-to-particle feedback are integral parts of the physical model.}
+}
+
+@article{TianEtAl2020CMPPIC,
+  author    = {Tian, Baolin and Zeng, Junsheng and Meng, Baoqing and Chen, Qian and Guo, Xiaohu and Xue, Kun},
+  title     = {Compressible Multiphase Particle-in-Cell Method ({CMP-PIC}) for Full-Pattern Flows of Gas--Particle Systems},
+  journal   = {Journal of Computational Physics},
+  year      = {2020},
+  volume    = {418},
+  pages     = {109602},
+  doi       = {10.1016/j.jcp.2020.109602},
+  url       = {https://doi.org/10.1016/j.jcp.2020.109602},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {CMP-PIC, compressible gas-particle flow, shock, dense particles, multiscale flow},
+  abstract  = {A compressible MP-PIC formulation is developed to cover gas--particle flow patterns involving strong compressibility and a broad range of particle concentrations. The method couples a compressible gas solver with parcel transport and cell-based particle closures. It supplies a relevant comparison for Riemann-based gas--particle solvers, while retaining the projection and feedback structure characteristic of MP-PIC.}
+}
+
+@article{LiuWangXu2019UGKSGasParticle,
+  author    = {Liu, Chang and Wang, Zhao and Xu, Kun},
+  title     = {A Unified Gas-Kinetic Scheme for Continuum and Rarefied Flows {VI}: Dilute Disperse Gas--Particle Multiphase System},
+  journal   = {Journal of Computational Physics},
+  year      = {2019},
+  volume    = {386},
+  pages     = {264--295},
+  doi       = {10.1016/j.jcp.2018.12.040},
+  url       = {https://doi.org/10.1016/j.jcp.2018.12.040},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {unified gas-kinetic scheme, gas-particle flow, dilute particles, multiscale transport, non-equilibrium},
+  abstract  = {This paper extends the unified gas-kinetic framework to dilute gas--particle multiphase systems. Gas and particle distribution functions are evolved with interphase forces, heat transfer, and particle collision effects over continuum and rarefied regimes. The formulation makes cell-local kinetic moments and collision relaxation part of the numerical evolution, providing the methodological basis for later gas-particle wave--particle solvers.}
+}
+
+@article{LiuZhuXu2020UGKWP,
+  author    = {Liu, Chang and Zhu, Yajun and Xu, Kun},
+  title     = {Unified Gas-Kinetic Wave--Particle Methods {I}: Continuum and Rarefied Gas Flow},
+  journal   = {Journal of Computational Physics},
+  year      = {2020},
+  volume    = {401},
+  pages     = {108977},
+  doi       = {10.1016/j.jcp.2019.108977},
+  url       = {https://doi.org/10.1016/j.jcp.2019.108977},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {UGKWP, wave-particle decomposition, multiscale flow, rarefied gas, kinetic method},
+  abstract  = {The unified gas-kinetic wave--particle method represents a kinetic distribution through coupled analytic wave and stochastic particle components. Their relative contribution adapts to the local flow regime, retaining particle transport where non-equilibrium effects are important while reducing particle cost near the continuum limit. This paper establishes the general wave--particle methodology later extended to disperse gas--particle flows.}
+}
+
+@article{YangEtAl2022UGKWPDisperse,
+  author    = {Yang, Xiaojian and Liu, Chang and Ji, Xing and Shyy, Wei and Xu, Kun},
+  title     = {Unified Gas-Kinetic Wave--Particle Methods {VI}: Disperse Dilute Gas--Particle Multiphase Flow},
+  journal   = {Communications in Computational Physics},
+  year      = {2022},
+  volume    = {31},
+  number    = {3},
+  pages     = {669--706},
+  doi       = {10.4208/cicp.OA-2021-0153},
+  url       = {https://doi.org/10.4208/cicp.OA-2021-0153},
+  issn      = {1991-7120},
+  publisher = {Global Science Press},
+  keywords  = {UGKWP, dilute gas-particle flow, kinetic particle, wave-particle, multiscale method},
+  abstract  = {The UGKWP framework is extended to disperse dilute gas--particle flow. Particle transport, inter-particle collisions and gas--particle interaction are treated within a multiscale wave--particle formulation that adapts to local non-equilibrium. The work clarifies why particle groups associated with a cell are repeatedly needed for kinetic evolution, moment recovery and phase coupling.}
+}
+
+@article{YangShyyXu2022GasParticleUGKWP,
+  author    = {Yang, Xiaojian and Shyy, Wei and Xu, Kun},
+  title     = {Unified Gas-Kinetic Wave--Particle Method for Gas--Particle Two-Phase Flow from Dilute to Dense Solid-Particle Limit},
+  journal   = {Physics of Fluids},
+  year      = {2022},
+  volume    = {34},
+  number    = {2},
+  pages     = {023312},
+  doi       = {10.1063/5.0081105},
+  url       = {https://doi.org/10.1063/5.0081105},
+  issn      = {1070-6631},
+  publisher = {AIP Publishing},
+  keywords  = {UGKWP, gas-solid flow, dilute-to-dense transition, particle collisions, fluidized flow},
+  abstract  = {A coupled GKS--UGKWP framework is proposed for gas--particle flows spanning dilute and dense solid limits. The particle phase changes continuously between Lagrangian particle transport and Eulerian wave evolution according to local collisionality, with drag, frictional pressure and packing treatments included. The paper is a direct physical-method baseline for cell-conditioned kinetic particle evolution in gas--solid systems.}
+}
+
+@article{YangEtAl2023UGKWPFluidizedBed,
+  author    = {Yang, Xiaojian and Wei, Yufeng and Shyy, Wei and Xu, Kun},
+  title     = {Unified Gas-Kinetic Wave--Particle Method for Three-Dimensional Simulation of Gas--Particle Fluidized Bed},
+  journal   = {Chemical Engineering Journal},
+  year      = {2023},
+  volume    = {453},
+  pages     = {139541},
+  doi       = {10.1016/j.cej.2022.139541},
+  url       = {https://doi.org/10.1016/j.cej.2022.139541},
+  issn      = {1385-8947},
+  publisher = {Elsevier},
+  keywords  = {UGKWP, fluidized bed, gas-solid flow, three-dimensional simulation, particle clustering},
+  abstract  = {The gas--particle UGKWP method is applied to three-dimensional fluidized beds. A gas-kinetic solver for the carrier phase is coupled with a multiscale wave--particle representation for solids to capture dilute transport, dense regions and particle clustering. The study demonstrates the engineering reach of the method and motivates efficient cell-wise particle organization for large three-dimensional calculations.}
+}
+
+@article{YangShyyXu2024PolydisperseUGKWP,
+  author    = {Yang, Xiaojian and Shyy, Wei and Xu, Kun},
+  title     = {Unified Gas-Kinetic Wave--Particle Method for Polydisperse Gas--Solid Particle Multiphase Flow},
+  journal   = {Journal of Fluid Mechanics},
+  year      = {2024},
+  volume    = {983},
+  pages     = {A37},
+  doi       = {10.1017/jfm.2024.80},
+  url       = {https://doi.org/10.1017/jfm.2024.80},
+  issn      = {0022-1120},
+  publisher = {Cambridge University Press},
+  keywords  = {UGKWP, polydisperse particles, gas-solid flow, multiscale method, kinetic theory},
+  abstract  = {This work generalizes gas--solid UGKWP to polydisperse particle populations. Multiple particle species with different sizes and response properties are evolved in a unified kinetic framework and coupled to the gas phase. The expanded number of particle groups and cell-local moments illustrates how polydispersity further increases pressure on particle--cell organization and repeated aggregation.}
+}
+
+@article{MertmannEtAl2011FineSortingPIC,
+  author    = {Mertmann, Philipp and Eremin, Denis and Mussenbrock, Thomas and Brinkmann, Ralf Peter and Awakowicz, Peter},
+  title     = {Fine-Sorting One-Dimensional Particle-in-Cell Algorithm with Monte-Carlo Collisions on a Graphics Processing Unit},
+  journal   = {Computer Physics Communications},
+  year      = {2011},
+  volume    = {182},
+  number    = {10},
+  pages     = {2161--2167},
+  doi       = {10.1016/j.cpc.2011.05.012},
+  url       = {https://doi.org/10.1016/j.cpc.2011.05.012},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {GPU, particle-in-cell, Monte Carlo collisions, particle sorting, cell locality},
+  abstract  = {A one-dimensional PIC code with Monte Carlo collisions is implemented on a GPU using fine spatial sorting of particles. Grouping particles by location improves data locality and makes cell-conditioned collision work practical on SIMT hardware. The paper is early prior art for treating particle order as a first-class GPU optimization rather than leaving particles in arbitrary global order.}
+}
+
+@article{DecykSingh2011AdaptablePIC,
+  author    = {Decyk, Viktor K. and Singh, Tajendra V.},
+  title     = {Adaptable Particle-in-Cell Algorithms for Graphical Processing Units},
+  journal   = {Computer Physics Communications},
+  year      = {2011},
+  volume    = {182},
+  number    = {3},
+  pages     = {641--648},
+  doi       = {10.1016/j.cpc.2010.11.009},
+  url       = {https://doi.org/10.1016/j.cpc.2010.11.009},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {GPU, particle-in-cell, particle ordering, data structure, memory bandwidth},
+  abstract  = {Parameterized PIC algorithms and data structures are designed for emerging many-core hardware. Particles are maintained in spatial order at each time step, enabling more efficient pushes and deposits while allowing implementation parameters to be tuned to a GPU. The study is direct prior art for persistent cell/tile-oriented particle organization and shows that reordering cost must be included in performance assessment.}
+}
+
+@article{KongEtAl2011PICDeposition,
+  author    = {Kong, Xianglong and Huang, Michael C. and Ren, Chuang and Decyk, Viktor K.},
+  title     = {Particle-in-Cell Simulations with Charge-Conserving Current Deposition on Graphic Processing Units},
+  journal   = {Journal of Computational Physics},
+  year      = {2011},
+  volume    = {230},
+  number    = {4},
+  pages     = {1676--1685},
+  doi       = {10.1016/j.jcp.2010.11.032},
+  url       = {https://doi.org/10.1016/j.jcp.2010.11.032},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {GPU, particle-in-cell, current deposition, write conflict, charge conservation},
+  abstract  = {The paper implements a relativistic electromagnetic PIC method with charge-conserving current deposition on GPUs. Particle threads contribute to shared grid quantities, making deposition collisions and memory access central design constraints. It provides a computational-physics precedent for reformulating many-particle-to-few-grid updates while preserving the discrete physical quantity represented by the deposition.}
+}
+
+@article{SuEtAl2012GPUDSMC,
+  author    = {Su, Chih-Chiang and Smith, M. R. and Kuo, F.-A. and Wu, Jong-Shinn and Hsieh, C.-W. and Tseng, K.-C.},
+  title     = {Large-Scale Simulations on Multiple Graphics Processing Units for the Direct Simulation Monte Carlo Method},
+  journal   = {Journal of Computational Physics},
+  year      = {2012},
+  volume    = {231},
+  number    = {23},
+  pages     = {7932--7958},
+  doi       = {10.1016/j.jcp.2012.07.038},
+  url       = {https://doi.org/10.1016/j.jcp.2012.07.038},
+  issn      = {0021-9991},
+  publisher = {Elsevier},
+  keywords  = {GPU, DSMC, particle indexing, cell counting, multi-GPU, rarefied flow},
+  abstract  = {A multi-GPU DSMC implementation keeps the full particle cycle on accelerator devices, including movement, indexing, collision selection and macroscopic sampling. Particle indexing counts and organizes particles by collision cell after transport. This is particularly relevant prior art because it couples a kinetic particle method to a repeatedly constructed cell directory rather than using the directory only for geometric neighbor search.}
+}
+
+@article{DecykSingh2014PICTiles,
+  author    = {Decyk, Viktor K. and Singh, Tajendra V.},
+  title     = {Particle-in-Cell Algorithms for Emerging Computer Architectures},
+  journal   = {Computer Physics Communications},
+  year      = {2014},
+  volume    = {185},
+  number    = {3},
+  pages     = {708--719},
+  doi       = {10.1016/j.cpc.2013.10.013},
+  url       = {https://doi.org/10.1016/j.cpc.2013.10.013},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {GPU, PIC, fine-grained tiles, particle reordering, atomic operation, SIMD},
+  abstract  = {The authors organize PIC particles into fine spatial tiles and compare collision-free and atomic collision-resolving GPU implementations. Per-tile particle counts, buffers for outgoing particles, prefix scans and hole filling maintain ordered storage as particles migrate. The work is close structural prior art for count/offset-based particle directories and clearly separates the cost of relation maintenance from particle deposition and field interpolation.}
+}
+
+@article{HaririEtAl2016PICEngine,
+  author    = {Hariri, F. and Tran, T. M. and Jocksch, A. and Lanti, E. and Progsch, J. and Messmer, P. and Brunner, S. and Gheller, C. and Villard, L.},
+  title     = {A Portable Platform for Accelerated {PIC} Codes and Its Application to {GPUs} Using {OpenACC}},
+  journal   = {Computer Physics Communications},
+  year      = {2016},
+  volume    = {207},
+  pages     = {69--82},
+  doi       = {10.1016/j.cpc.2016.05.008},
+  url       = {https://doi.org/10.1016/j.cpc.2016.05.008},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {PIC, GPU, OpenACC, performance portability, histogram, prefix sum, reduction},
+  abstract  = {PIC_ENGINE is designed as a performance-portable test bed for particle-in-cell algorithms on heterogeneous many-core systems. It compares a pre-binned particle structure with a contiguous layout maintained by histogram, prefix-sum, particle and hole buffers, and bucket sorting. The treatment of misplaced particles and remaining holes makes this direct prior art for lifecycle-aware order maintenance, while also exposing the data-movement and auxiliary-buffer costs of persistent spatial ordering.}
+}
+
+@article{BeckEtAl2019FineGrainSorting,
+  author    = {Beck, A. and Derouillat, J. and Lobet, M. and Farjallah, A. and Massimo, F. and Zemzemi, I. and Perez, F. and Vinci, T. and Grech, M.},
+  title     = {Adaptive {SIMD} Optimizations in Particle-in-Cell Codes with Fine-Grain Particle Sorting},
+  journal   = {Computer Physics Communications},
+  year      = {2019},
+  volume    = {244},
+  pages     = {246--263},
+  doi       = {10.1016/j.cpc.2019.05.001},
+  url       = {https://doi.org/10.1016/j.cpc.2019.05.001},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {particle-in-cell, SIMD, fine-grain sorting, cell-based ordering, vectorization, GPU},
+  abstract  = {The SMILEI PIC code uses systematic cell-based fine-grain particle sorting to improve SIMD efficiency and memory access. The work evaluates when sorting overhead is repaid by faster particle pushes and deposits, and adapts execution to local particle populations. It is strong prior art for the claim that a particle directory can be valuable because multiple downstream kernels reuse the resulting locality.}
+}
+
+@article{DiamondEtAl2021PUMIPic,
+  author    = {Diamond, Gerrett and Smith, Cameron W. and Zhang, Chonglin and Yoon, Eisung and Shephard, Mark S.},
+  title     = {{PUMIPic}: A Mesh-Based Approach to Unstructured-Mesh Particle-in-Cell on {GPUs}},
+  journal   = {Journal of Parallel and Distributed Computing},
+  year      = {2021},
+  volume    = {157},
+  pages     = {1--12},
+  doi       = {10.1016/j.jpdc.2021.06.004},
+  url       = {https://doi.org/10.1016/j.jpdc.2021.06.004},
+  issn      = {0743-7315},
+  publisher = {Elsevier},
+  keywords  = {PUMIPic, unstructured mesh, GPU, mesh-owned particles, particle-mesh coupling, scalability},
+  abstract  = {PUMIPic makes the distributed mesh the predominant data structure and stores particles by mesh entities using a Sell-C-Sigma-derived layout. After particle push and parent-element update, the particle structure is rebuilt either by full reconstruction or in place when padding is sufficient; interprocess migration is incorporated before the rebuild. This is strong prior art for explicit particle--mesh lifecycle management and exposes a trade-off between padding memory, in-place updates and full data-structure reconstruction.}
+}
+
+@article{FanEtAl2023MultiGPUUGKWP,
+  author    = {Fan, Guochao and Zhao, Wenwen and Yao, Shaobo and Jiang, Zhongzheng and Chen, Weifang},
+  title     = {The Implementation of the Three-Dimensional Unified Gas-Kinetic Wave--Particle Method on Multiple Graphics Processing Units},
+  journal   = {Physics of Fluids},
+  year      = {2023},
+  volume    = {35},
+  number    = {8},
+  pages     = {086108},
+  doi       = {10.1063/5.0166092},
+  url       = {https://doi.org/10.1063/5.0166092},
+  issn      = {1070-6631},
+  publisher = {AIP Publishing},
+  keywords  = {UGKWP, GPU, multi-GPU, particle parallelism, memory management, rarefied flow},
+  abstract  = {This work implements the three-dimensional UGKWP method on multiple GPUs. It develops separate cell- and particle-oriented parallel strategies together with device memory management and distributed execution, then evaluates performance on representative flows. The paper is the primary implementation baseline for discussing whether a new GKP data organization improves local particle--cell work or addresses the separate issue of multi-GPU scaling.}
+}
+
+@article{YuEtAl2024PHCounting,
+  author    = {Yu, Hang and Xie, Wenjia and Ren, Weijie and Tian, Zhengyu},
+  title     = {A Piecewise-Hierarchical Particle Count Method Suitable for the Implementation of the Unified Gas-Kinetic Wave--Particle Method on Graphics Processing Unit Devices},
+  journal   = {Physics of Fluids},
+  year      = {2024},
+  volume    = {36},
+  number    = {10},
+  pages     = {101703},
+  doi       = {10.1063/5.0227425},
+  url       = {https://doi.org/10.1063/5.0227425},
+  issn      = {1070-6631},
+  publisher = {AIP Publishing},
+  keywords  = {UGKWP, GPU, particle counting, memory hierarchy, access conflict, SIMT},
+  abstract  = {A piecewise-hierarchical counting strategy is developed for the computationally intensive particle-count stage of GPU UGKWP. The method exploits the GPU memory hierarchy and decomposes counting to reduce access conflicts, reporting a 3.37-fold acceleration of the targeted kernel and more than 30 percent overall improvement in the tested program. It is the closest direct comparator for CP-CST construction, but not for a later heavy-cell multi-moment reduction kernel.}
+}
+
+@article{TianEtAl2025UGKWPTracking,
+  author    = {Tian, Zhengyu and Chu, Yuhang and Yu, Hang and Fu, Qianyue and Ren, Weijie},
+  title     = {Optimization Algorithm for the Unstructured {UGKWP} Particle Tracking Process Based on a {GPU}},
+  journal   = {Aerospace},
+  year      = {2025},
+  volume    = {12},
+  number    = {11},
+  pages     = {1005},
+  doi       = {10.3390/aerospace12111005},
+  url       = {https://doi.org/10.3390/aerospace12111005},
+  issn      = {2226-4310},
+  publisher = {MDPI},
+  keywords  = {UGKWP, GPU, unstructured mesh, particle tracking, warp divergence, block sharing},
+  abstract  = {The paper targets thread divergence during UGKWP particle tracking on unstructured meshes. Dynamic marking and block-level work sharing increase the fraction of active threads and improve tracking performance for irregular trajectories. This work should be cited as a transport-stage optimization: it changes how particles traverse cells, whereas CP-CST concerns how particles already associated with cells are organized for repeated kinetic coupling and reduction.}
+}
+
+@article{XuEtAl2011GPUDEM,
+  author    = {Xu, Ji and Qi, Huabiao and Fang, Xiaojian and Lu, Liqiang and Ge, Wei and Wang, Xiaowei and Xu, Ming and Chen, Feiguo and He, Xianfeng and Li, Jinghai},
+  title     = {Quasi-Real-Time Simulation of Rotating Drum Using Discrete Element Method with Parallel {GPU} Computing},
+  journal   = {Particuology},
+  year      = {2011},
+  volume    = {9},
+  number    = {4},
+  pages     = {446--450},
+  doi       = {10.1016/j.partic.2011.01.003},
+  url       = {https://doi.org/10.1016/j.partic.2011.01.003},
+  issn      = {1674-2001},
+  publisher = {Elsevier},
+  keywords  = {GPU, DEM, rotating drum, granular flow, parallel particle simulation},
+  abstract  = {An early GPU implementation of the discrete element method is applied to a rotating drum. The work demonstrates that contact evaluation and independent particle updates can exploit accelerator throughput sufficiently to approach interactive simulation rates for the tested system. It supports the introductory argument that Lagrangian particle phases are natural GPU workloads, while not addressing fluid coupling or GKP moment deposition.}
+}
+
+@article{GovenderEtAl2016BlazeDEM,
+  author    = {Govender, Nicolin and Wilke, Daniel N. and Kok, Schalk},
+  title     = {{Blaze-DEMGPU}: Modular High-Performance {DEM} Framework for the {GPU} Architecture},
+  journal   = {SoftwareX},
+  year      = {2016},
+  volume    = {5},
+  pages     = {62--66},
+  doi       = {10.1016/j.softx.2016.04.004},
+  url       = {https://doi.org/10.1016/j.softx.2016.04.004},
+  issn      = {2352-7110},
+  publisher = {Elsevier},
+  keywords  = {GPU, DEM, granular dynamics, modular software, contact detection},
+  abstract  = {Blaze-DEMGPU provides a modular discrete-element simulation framework designed for GPU hardware. Its software structure separates particle data, contact laws and GPU execution while targeting large granular systems. The work is a milestone in reusable GPU-DEM infrastructure, but its principal spatial organization supports contact detection rather than repeated gas-particle cell moments and feedback.}
+}
+
+@article{TianEtAl2017MultiGPUDEM,
+  author    = {Tian, Yuan and Zhang, Sheng and Lin, Ping and Yang, Qiong and Yang, Guanghui and Yang, Lei},
+  title     = {Implementing Discrete Element Method for Large-Scale Simulation of Particles on Multiple {GPUs}},
+  journal   = {Computers \& Chemical Engineering},
+  year      = {2017},
+  volume    = {104},
+  pages     = {231--240},
+  doi       = {10.1016/j.compchemeng.2017.04.019},
+  url       = {https://doi.org/10.1016/j.compchemeng.2017.04.019},
+  issn      = {0098-1354},
+  publisher = {Elsevier},
+  keywords  = {DEM, multi-GPU, linked-cell list, domain decomposition, particle communication},
+  abstract  = {A large-scale DEM implementation is distributed across multiple GPUs. A linked-cell list accelerates contact candidate identification and also assists communication organization between devices. The paper establishes linked-cell particle organization and multi-GPU migration as mature DEM techniques, while highlighting that such neighbor-search directories have a different physical role from a GKP cell-wise kinetic coupling operator.}
+}
+
+@article{HeEtAl2020CPUGPUCFDDEM,
+  author    = {He, Yi and Muller, Frans and Hassanpour, Ali and Bayly, Andrew E.},
+  title     = {A {CPU--GPU} Cross-Platform Coupled {CFD--DEM} Approach for Complex Particle--Fluid Flows},
+  journal   = {Chemical Engineering Science},
+  year      = {2020},
+  volume    = {223},
+  pages     = {115712},
+  doi       = {10.1016/j.ces.2020.115712},
+  url       = {https://doi.org/10.1016/j.ces.2020.115712},
+  issn      = {0009-2509},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, CPU-GPU coupling, particle-cell mapping, cell-based transfer, interphase coupling},
+  abstract  = {A standalone GPU DEM solver is coupled to a CPU CFD package for complex particle--fluid flows. Only cell-based hydrodynamic information is exchanged, while particle mapping, void fraction, drag and coupling source calculations are moved to the GPU to avoid earlier CPU bottlenecks. This is direct prior art for GPU-resident particle--cell mapping and cell-based coupling data transfer.}
+}
+
+@article{FangEtAl2021ChronoGPU,
+  author    = {Fang, Luning and Zhang, Ruochun and Vanden Heuvel, Colin and Serban, Radu and Negrut, Dan},
+  title     = {{Chrono::GPU}: An Open-Source Simulation Package for Granular Dynamics Using the Discrete Element Method},
+  journal   = {Processes},
+  year      = {2021},
+  volume    = {9},
+  number    = {10},
+  pages     = {1813},
+  doi       = {10.3390/pr9101813},
+  url       = {https://doi.org/10.3390/pr9101813},
+  issn      = {2227-9717},
+  publisher = {MDPI},
+  keywords  = {Chrono, GPU, DEM, granular dynamics, open-source software},
+  abstract  = {Chrono::GPU is an open-source GPU package for large granular dynamics simulations using DEM. It emphasizes compact particle data, efficient broad-phase contact processing and extensible simulation workflows. The package illustrates the maturity of GPU-native particle engines and provides supporting context for the shift from isolated kernels toward reusable, accelerator-resident particle infrastructure.}
+}
+
+@article{Lu2022MFiXGPUDEM,
+  author    = {Lu, Liqiang},
+  title     = {{GPU}-Accelerated {MFiX-DEM} Simulations of Granular and Multiphase Flows},
+  journal   = {Particuology},
+  year      = {2022},
+  volume    = {62},
+  pages     = {14--24},
+  doi       = {10.1016/j.partic.2021.08.001},
+  url       = {https://doi.org/10.1016/j.partic.2021.08.001},
+  issn      = {1674-2001},
+  publisher = {Elsevier},
+  keywords  = {MFiX-DEM, GPU, granular flow, gas-solid flow, CFD-DEM},
+  abstract  = {The MFiX-DEM particle solver is accelerated on GPUs and evaluated for granular and coupled multiphase applications. The work shows large benefits from moving DEM contact and particle operations to the device and discusses integration with the established MFiX framework. It is a key milestone between standalone GPU-DEM and production gas--solid CFD--DEM capability.}
+}
+
+@article{MusserEtAl2022MFiXExa,
+  author    = {Musser, Jordan and Almgren, Ann S. and Fullmer, William D. and Antepara, Oscar and Bell, John B. and Blaschke, Johannes and Gott, Kevin and Myers, Andrew and Porcu, Roberto and Rangarajan, Deepak and Rosso, Michele and Zhang, Weiqun and Syamlal, Madhava},
+  title     = {{MFiX-Exa}: A Path toward Exascale {CFD--DEM} Simulations},
+  journal   = {The International Journal of High Performance Computing Applications},
+  year      = {2022},
+  volume    = {36},
+  number    = {1},
+  pages     = {40--58},
+  doi       = {10.1177/10943420211009293},
+  url       = {https://doi.org/10.1177/10943420211009293},
+  issn      = {1094-3420},
+  publisher = {SAGE Publications},
+  keywords  = {MFiX-Exa, exascale, CFD-DEM, GPU, AMReX, performance portability},
+  abstract  = {MFiX-Exa redesigns CFD--DEM algorithms and data structures for accelerator-based exascale systems. Built on performance-portable infrastructure, it addresses coupled fluid and particle execution, memory hierarchy, scalable communication and heterogeneous architectures as an integrated problem. The project marks the transition from attaching a GPU DEM kernel to a CPU solver toward co-designing the full multiphase application.}
+}
+
+@article{PorcuEtAl2023MFiXExaThermochemistry,
+  author    = {Porcu, Roberto and Musser, Jordan and Almgren, Ann S. and Bell, John B. and Fullmer, William D. and Rangarajan, Deepak},
+  title     = {{MFiX-Exa}: {CFD--DEM} Simulations of Thermodynamics and Chemical Reactions in Multiphase Flows},
+  journal   = {Chemical Engineering Science},
+  year      = {2023},
+  volume    = {273},
+  pages     = {118614},
+  doi       = {10.1016/j.ces.2023.118614},
+  url       = {https://doi.org/10.1016/j.ces.2023.118614},
+  issn      = {0009-2509},
+  publisher = {Elsevier},
+  keywords  = {MFiX-Exa, CFD-DEM, thermodynamics, chemical reaction, GPU, exascale},
+  abstract  = {Thermodynamic and chemical-reaction capabilities are added to the MFiX-Exa CFD--DEM framework. The paper demonstrates that accelerator-oriented particle--fluid infrastructure can support heat and species exchange in addition to mechanics. It represents the frontier requirement that data organization remain reusable as the number of per-cell and per-particle coupled quantities grows.}
+}
+
+@article{WooEtAl2023MFiXAI,
+  author    = {Woo, Mino and Jordan, Terry and Nandi, Tarak and Dietiker, Jean Fran{\c{c}}ois and Guenther, Christopher and Van Essendelft, Dirk},
+  title     = {Development of an Equation-Based Parallelization Method for Multiphase Particle-in-Cell Simulations},
+  journal   = {Engineering with Computers},
+  year      = {2023},
+  volume    = {39},
+  number    = {5},
+  pages     = {3577--3591},
+  doi       = {10.1007/s00366-022-01768-6},
+  url       = {https://doi.org/10.1007/s00366-022-01768-6},
+  issn      = {0177-0667},
+  publisher = {Springer Nature},
+  keywords  = {MP-PIC, GPU, MFiX-AI, equation decomposition, TensorFlow, NVLink},
+  abstract  = {MFiX-AI maps different equation sets to multiple GPUs instead of applying conventional spatial domain decomposition. The design trades frequent global synchronizations for less frequent high-bandwidth state transfers and is evaluated on MP-PIC simulations. It is useful adjacent evidence that GPU multiphase methods increasingly reorganize whole discrete operators around hardware topology, although it does not propose a particle--cell directory.}
+}
+
+@article{ZhuEtAl2023DynamicLoadBalance,
+  author    = {Zhu, Aiqi and Chang, Qi and Xu, Ji and Ge, Wei},
+  title     = {A Dynamic Load-Balancing Algorithm for {CFD--DEM} Simulation with {CPU--GPU} Heterogeneous Computing},
+  journal   = {Powder Technology},
+  year      = {2023},
+  volume    = {428},
+  pages     = {118782},
+  doi       = {10.1016/j.powtec.2023.118782},
+  url       = {https://doi.org/10.1016/j.powtec.2023.118782},
+  issn      = {0032-5910},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, GPU, dynamic load balancing, heterogeneous computing, nonuniform particles},
+  abstract  = {A dynamic load-balancing method is developed for CPU--GPU heterogeneous CFD--DEM simulations. It responds to spatially and temporally nonuniform particle workloads that otherwise leave computational resources underused. The study is relevant to CP-CST because the same particle clustering that creates load imbalance also creates hotspot cells and highly uneven segment lengths in cell-centered reductions.}
+}
+
+@article{GouShen2024GPUCFDDEM,
+  author    = {Gou, Dazhao and Shen, Yansong},
+  title     = {{GPU}-Accelerated {CFD--DEM} Modeling of Gas--Solid Flow with Complex Geometry and an Application to Raceway Dynamics in Industry-Scale Blast Furnaces},
+  journal   = {Chemical Engineering Science},
+  year      = {2024},
+  volume    = {294},
+  pages     = {120101},
+  doi       = {10.1016/j.ces.2024.120101},
+  url       = {https://doi.org/10.1016/j.ces.2024.120101},
+  issn      = {0009-2509},
+  publisher = {Elsevier},
+  keywords  = {GPU, CFD-DEM, gas-solid flow, complex geometry, blast furnace, raceway},
+  abstract  = {A GPU-accelerated CFD--DEM framework is developed for gas--solid flow in complex industrial geometry and applied to blast-furnace raceway dynamics. The work emphasizes scalable particle and coupling calculations while retaining geometric flexibility. It demonstrates that contemporary GPU two-phase research is judged by end-to-end engineering capability, not only by isolated DEM contact acceleration.}
+}
+
+@article{GouShen2024GPURCFDDEM,
+  author    = {Gou, Dazhao and Shen, Yansong},
+  title     = {{GPU}-Powered {CFD--DEM} Framework for Modelling Large-Scale Gas--Solid Reacting Flows ({GPU-rCFD-DEM}) and an Industry Application},
+  journal   = {Chemical Engineering Science},
+  year      = {2024},
+  volume    = {299},
+  pages     = {120536},
+  doi       = {10.1016/j.ces.2024.120536},
+  url       = {https://doi.org/10.1016/j.ces.2024.120536},
+  issn      = {0009-2509},
+  publisher = {Elsevier},
+  keywords  = {GPU, reacting CFD-DEM, gas-solid flow, thermochemistry, industrial simulation},
+  abstract  = {The GPU-rCFD-DEM framework extends large-scale GPU-accelerated particle simulation and coupling to reacting gas--solid flows. It is applied to an industrial system with coupled transport and reaction processes. The increasing number of exchanged fields and source terms reinforces the need for reusable particle--cell organization, although the framework remains physically and algorithmically distinct from kinetic-particle collision and moment recovery.}
+}
+
+@article{YuEtAl2024GPUDEM,
+  author    = {Yu, Jiahui and Wang, Shuai and Luo, Kun and Fan, Jianren},
+  title     = {{GPU}-Accelerated Discrete Element Simulation of Granular and Gas--Solid Flows},
+  journal   = {Powder Technology},
+  year      = {2024},
+  volume    = {437},
+  pages     = {119475},
+  doi       = {10.1016/j.powtec.2024.119475},
+  url       = {https://doi.org/10.1016/j.powtec.2024.119475},
+  issn      = {0032-5910},
+  publisher = {Elsevier},
+  keywords  = {GPU, DEM, CFD-DEM, MPI coupling, gas-solid flow, fluidized bed},
+  abstract  = {An efficient GPU particle-collision algorithm is coupled to a CFD solver through MPI for granular and dense gas--solid flows. Verification cases and fluidized-bed simulations establish physical reliability, while performance tests quantify acceleration of the DEM stage. The architecture represents a current hybrid baseline in which particle computation is GPU-centric but solver coupling remains an explicit subsystem.}
+}
+
+@article{KianimoqadamLapp2024AsyncGPUDEM,
+  author    = {Kianimoqadam, Alireza and Lapp, Justin L.},
+  title     = {Asynchronous {GPU}-Based {DEM} Solver Embedded in Commercial {CFD} Software with Polyhedral Mesh Support},
+  journal   = {Powder Technology},
+  year      = {2024},
+  volume    = {444},
+  pages     = {120040},
+  doi       = {10.1016/j.powtec.2024.120040},
+  url       = {https://doi.org/10.1016/j.powtec.2024.120040},
+  issn      = {0032-5910},
+  publisher = {Elsevier},
+  keywords  = {GPU, DEM, CFD coupling, asynchronous execution, particle-cell search, polyhedral mesh},
+  abstract  = {A GPU DEM solver is directly embedded into commercial CFD software through dynamic libraries, removing the network layer used in earlier cross-platform coupling. CFD mesh information is imported into the particle solver, and the particle--cell search is simplified to support polyhedral meshes with lower memory cost. The study is direct prior art for treating cell mapping and coupling integration as performance-critical design choices.}
+}
+
+@article{GouShen2025Superquadric,
+  author    = {Gou, Dazhao and Shen, Yansong},
+  title     = {{GPU}-Accelerated {CFD--DEM} Framework for Large-Scale Gas--Solid Flows with Superquadric Particles},
+  journal   = {Chemical Engineering Journal},
+  year      = {2025},
+  volume    = {525},
+  pages     = {170046},
+  doi       = {10.1016/j.cej.2025.170046},
+  url       = {https://doi.org/10.1016/j.cej.2025.170046},
+  issn      = {1385-8947},
+  publisher = {Elsevier},
+  keywords  = {GPU, CFD-DEM, superquadric particle, non-spherical particle, gas-solid flow, mixing},
+  abstract  = {GPU-SQ-CFD-DEM extends high-speed gas--solid simulation to non-spherical particles represented by superquadrics. DEM and coupling calculations use GPU parallelism, while the fluid calculation is CPU-parallel; experiments in fluidized beds validate pressure, height and orientation statistics. The work shows that advanced coupling and geometric particle descriptions are a current frontier, but also that hybrid residency remains common.}
+}
+
+@article{GouShen2026HeatTransfer,
+  author    = {Gou, Dazhao and Shen, Yansong},
+  title     = {A {GPU}-Based {CFD--DEM} Approach for Modelling of Complex Gas--Solid Flow with Heat Transfer},
+  journal   = {International Journal of Heat and Mass Transfer},
+  year      = {2026},
+  volume    = {256},
+  pages     = {128014},
+  doi       = {10.1016/j.ijheatmasstransfer.2025.128014},
+  url       = {https://doi.org/10.1016/j.ijheatmasstransfer.2025.128014},
+  issn      = {0017-9310},
+  publisher = {Elsevier},
+  keywords  = {GPU, CFD-DEM, gas-solid flow, heat transfer, complex geometry, industrial scale},
+  abstract  = {A high-performance GPU-based CFD--DEM model incorporates gas--solid heat transfer, diverse CFD meshes and arbitrary DEM boundaries. Validation covers spout-bed and cooling-fluidized-bed experiments, followed by simulations with roughly five to ten million particles. Reported acceleration of both the CFD and DEM stages, together with GPU coupling, makes this a representative 2026 benchmark for end-to-end industrial-scale two-phase computation.}
+}
+
+@article{GrafEtAl2026ScaleUp,
+  author    = {Graf, Christoph and Lichtmannegger, Yannik and Str{\"o}hle, Jochen and Epple, Bernd},
+  title     = {Scale-Up of {CFD--DEM} Simulation of Chemical Looping Gasification by {GPU} Acceleration},
+  journal   = {Particuology},
+  year      = {2026},
+  volume    = {112},
+  pages     = {62--73},
+  doi       = {10.1016/j.partic.2026.02.020},
+  url       = {https://doi.org/10.1016/j.partic.2026.02.020},
+  issn      = {1674-2001},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, GPU, chemical looping gasification, scale-up, fluidized bed, bottleneck migration},
+  abstract  = {GPU acceleration is used to scale CFD--DEM simulations of chemical-looping gasification toward larger fluidized-bed systems. Strong acceleration of the particle and coupling work changes the performance balance so that the gas-phase calculation can become dominant. The study is important for arguing that useful GPU methods must report bottleneck migration and full-application timing rather than a particle-only speedup.}
+}
+
+@article{MaggioAprileEtAl2026LEDDS,
+  author    = {Maggio-Aprile, Rapha{\"e}l and Rambosson, Maxime and Coreixas, Christophe and Latt, Jonas},
+  title     = {{LEDDS}: Portable {LBM--DEM} Simulations on {GPUs}},
+  journal   = {Computer Physics Communications},
+  year      = {2026},
+  volume    = {327},
+  pages     = {110294},
+  doi       = {10.1016/j.cpc.2026.110294},
+  url       = {https://doi.org/10.1016/j.cpc.2026.110294},
+  issn      = {0010-4655},
+  publisher = {Elsevier},
+  keywords  = {LBM-DEM, GPU, performance portability, cell-linked list, prefix sum, sort, reduction},
+  abstract  = {LEDDS presents a performance-portable GPU LBM--DEM solver whose coupling stages are decomposed into parallel primitives. Interface-cell identification, per-cell force computation and force reduction use map, sort and prefix-sum operations, while a cell-linked list supports particle interactions. It is close prior art for generic directory construction and cell-wise reduction. The paper emphasizes portable primitive composition; lifecycle coordination between a count--scan--scatter compressed directory, full-state particle compaction and subsequent directory reconstruction is not reported.}
+}
+
+@article{ZhuEtAl2026MovingMesh,
+  author    = {Zhu, Qixuan and Feng, Yuqing and Witt, Peter and Bruckard, Warren and Gou, Dazhao and Yang, Runyu},
+  title     = {{GPU}-Accelerated {CFD--DEM} Coupling Strategy for Large-Scale Solid--Liquid--Gas Flows in Moving-Mesh Systems, with Application to Wet Grinding in an Autogenous Mill},
+  journal   = {Applied Mathematical Modelling},
+  year      = {2026},
+  volume    = {159},
+  pages     = {117018},
+  doi       = {10.1016/j.apm.2026.117018},
+  url       = {https://doi.org/10.1016/j.apm.2026.117018},
+  issn      = {0307-904X},
+  publisher = {Elsevier},
+  keywords  = {GPU, CFD-DEM, dynamic cell mapping, moving mesh, solid-liquid-gas flow, particle identification},
+  note      = {Online article with a November 2026 volume assignment; metadata should be rechecked before submission.},
+  abstract  = {A fully GPU-based coupling strategy is introduced within a hybrid CFD--VOF--DEM framework for moving-mesh three-phase flows. Bounding-box-based dynamic cell mapping greatly accelerates particle-to-cell identification and supports a full-scale autogenous mill calculation with ten million particles. The paper marks dynamic mapping as a standalone algorithmic frontier, particularly when previous-cell information and moving geometry can be exploited.}
+}
+
+@misc{SchmalfussEtAl2026ScaleTrack,
+  author        = {Schmalfu{\ss}, Silvio and Lesnik, Sergey and Rusche, Henrik and Niedermeier, Dennis},
+  title         = {{SCALE-TRACK}: Asynchronous Euler--Lagrange Particle Tracking on Heterogeneous Computing Architecture},
+  year          = {2026},
+  eprint        = {2603.26691},
+  archiveprefix = {arXiv},
+  primaryclass  = {physics.comp-ph},
+  doi           = {10.48550/arXiv.2603.26691},
+  url           = {https://doi.org/10.48550/arXiv.2603.26691},
+  keywords      = {Euler-Lagrange, GPU, asynchronous particle tracking, cache locality, multi-GPU, scalability},
+  note          = {Preprint; not used as the sole evidence for a novelty claim.},
+  abstract      = {SCALE-TRACK proposes an asynchronous Euler--Lagrange particle-tracking architecture for heterogeneous systems. Cache-friendly chunked partitions and decoupled execution are used to support very large particle populations and multi-GPU scaling, with billion-scale results reported by the authors. As a preprint, it is best used to identify the frontier of asynchronous tracking and data partitioning rather than to establish settled prior art.}
+}
+
+@article{ZhouEtAl2026MappingReview,
+  author    = {Zhou, Lianyong and Li, Zhongmei and Luo, Zheng-Hong and Zhu, Li-Tao},
+  title     = {Mapping Strategies for Unresolved {CFD--DEM} Modeling of Fluid--Solid Flows: Latest Developments and Perspectives},
+  journal   = {Particuology},
+  year      = {2026},
+  volume    = {108},
+  pages     = {41--53},
+  doi       = {10.1016/j.partic.2025.11.008},
+  url       = {https://doi.org/10.1016/j.partic.2025.11.008},
+  issn      = {1674-2001},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, particle-fluid mapping, coarse graining, local mapping, non-local mapping, coupling accuracy},
+  abstract  = {This perspective classifies unresolved CFD--DEM particle-to-fluid mapping into local, non-local and two-step strategies. It compares their smoothness, conservation, computational cost, parallel behavior and suitability for difficult mesh-to-particle size ratios, complex grids and non-spherical particles. The review is essential for separating a numerical coarse-graining rule, which defines weights and affected cells, from a GPU directory that accelerates evaluation of a chosen rule.}
+}
+
+@article{NegahdariEtAl2026AdaptiveGaussian,
+  author    = {Negahdari, Najmeh and Khodabandehlou, Ramin and Norouzi, Hamid Reza},
+  title     = {Adaptive Gaussian Mapping for Unresolved {CFD--DEM} Coupling},
+  journal   = {Particuology},
+  year      = {2026},
+  volume    = {117},
+  pages     = {60--75},
+  doi       = {10.1016/j.partic.2026.06.035},
+  url       = {https://doi.org/10.1016/j.partic.2026.06.035},
+  issn      = {1674-2001},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, adaptive Gaussian mapping, porosity, coarse graining, GPU, fluidized bed},
+  note      = {Recent online publication; volume metadata should be rechecked before submission.},
+  abstract  = {An adaptive Gaussian particle-to-cell mapping is proposed for unresolved CFD--DEM when local cell-to-particle size ratios vary or approach unity. Kernel width is adjusted from local particle and mesh scales, and tests quantify mapping errors on hexahedral and polyhedral meshes before fluidized-bed validation. Because the method changes the interpolation support and weights, it is a clear example of a numerical mapping innovation rather than only a data-layout optimization.}
+}
+
+@article{CroweEtAl1977PSICELL,
+  author    = {Crowe, Clayton T. and Sharma, M. P. and Stock, D. E.},
+  title     = {The Particle-Source-In Cell ({PSI-CELL}) Model for Gas-Droplet Flows},
+  journal   = {Journal of Fluids Engineering},
+  year      = {1977},
+  volume    = {99},
+  number    = {2},
+  pages     = {325--332},
+  doi       = {10.1115/1.3448756},
+  url       = {https://doi.org/10.1115/1.3448756},
+  issn      = {0098-2202},
+  publisher = {ASME},
+  keywords  = {PSI-CELL, gas-droplet flow, Euler-Lagrange coupling, source terms},
+  abstract  = {The PSI-CELL formulation represents the effects of dispersed droplets on a carrier gas through cell-based mass, momentum and energy source terms. It is a foundational reference for two-way Euler--Lagrange coupling and for distinguishing conventional source deposition from the cell-conditioned kinetic evolution considered in GKP methods.}
+}
+
+@article{Bowers2001HybridCountingSort,
+  author    = {Bowers, Kevin J.},
+  title     = {Accelerating a Particle-in-Cell Simulation Using a Hybrid Counting Sort},
+  journal   = {Journal of Computational Physics},
+  year      = {2001},
+  volume    = {173},
+  number    = {2},
+  pages     = {393--411},
+  doi       = {10.1006/jcph.2001.6851},
+  url       = {https://doi.org/10.1006/jcph.2001.6851},
+  issn      = {0021-9991},
+  publisher = {Academic Press},
+  keywords  = {particle-in-cell, counting sort, particle ordering, cache locality},
+  abstract  = {A hybrid counting sort is integrated with particle advance and accumulation to restore spatial ordering as particles drift, disappear and are created. The work establishes early prior art for treating particle order as a persistent algorithmic concern rather than rebuilding an unrelated auxiliary structure only when a deposition kernel is called.}
+}
+
+@article{StantchevEtAl2008ParticleToGrid,
+  author    = {Stantchev, George and Dorland, William and Gumerov, Nail},
+  title     = {Fast Parallel Particle-to-Grid Interpolation for Plasma {PIC} Simulations on the {GPU}},
+  journal   = {Journal of Parallel and Distributed Computing},
+  year      = {2008},
+  volume    = {68},
+  number    = {10},
+  pages     = {1339--1349},
+  doi       = {10.1016/j.jpdc.2008.05.009},
+  url       = {https://doi.org/10.1016/j.jpdc.2008.05.009},
+  issn      = {0743-7315},
+  publisher = {Elsevier},
+  keywords  = {particle-in-cell, GPU, particle-to-grid interpolation, binning, data locality},
+  abstract  = {The paper analyzes irregular particle-to-grid interpolation on GPUs and uses particle rearrangement with spatial bins to improve memory behavior and parallel deposition. It is direct prior art for GPU particle organization and for the general principle that cell coherence can be created to accelerate repeated particle--mesh interactions.}
+}
+
+@article{XuEtAl2012HybridCPUGPU,
+  author    = {Xu, Ming and Chen, Feiguo and Liu, Xinhua and Ge, Wei and Li, Jinghai},
+  title     = {Discrete Particle Simulation of Gas--Solid Two-Phase Flows with Multi-Scale {CPU--GPU} Hybrid Computation},
+  journal   = {Chemical Engineering Journal},
+  year      = {2012},
+  volume    = {207--208},
+  pages     = {746--757},
+  doi       = {10.1016/j.cej.2012.07.049},
+  url       = {https://doi.org/10.1016/j.cej.2012.07.049},
+  issn      = {1385-8947},
+  publisher = {Elsevier},
+  keywords  = {gas-solid flow, discrete particle method, CPU-GPU, heterogeneous computing, particle mapping},
+  abstract  = {A multi-scale hybrid implementation advances the particle computation on GPUs while retaining the continuum gas calculation and parts of the coordination work on CPUs. The study illustrates an early stage of GPU gas--solid computing in which particle mapping and host--device division are central architectural choices.}
+}
+
+@article{SunXiao2015DiffusionCoarseGraining,
+  author    = {Sun, Rui and Xiao, Heng},
+  title     = {Diffusion-Based Coarse Graining in Hybrid Continuum--Discrete Solvers: Theoretical Formulation and a Priori Tests},
+  journal   = {International Journal of Multiphase Flow},
+  year      = {2015},
+  volume    = {77},
+  pages     = {142--157},
+  doi       = {10.1016/j.ijmultiphaseflow.2015.08.014},
+  url       = {https://doi.org/10.1016/j.ijmultiphaseflow.2015.08.014},
+  issn      = {0301-9322},
+  publisher = {Elsevier},
+  keywords  = {coarse graining, CFD-DEM, particle-to-mesh mapping, diffusion, conservation},
+  abstract  = {A diffusion-based formulation maps discrete-particle information to continuum fields while addressing conservation, smoothness and mesh sensitivity. It exemplifies a numerical mapping innovation that changes the support and weights of particle-to-grid transfer, which is conceptually distinct from reorganizing an unchanged mapping into a compressed computational directory.}
+}
+
+@article{NorouziEtAl2017HybridCPUGPU,
+  author    = {Norouzi, Hamid Reza and Zarghami, Reza and Mostoufi, Navid},
+  title     = {New Hybrid {CPU--GPU} Solver for {CFD--DEM} Simulation of Fluidized Beds},
+  journal   = {Powder Technology},
+  year      = {2017},
+  volume    = {316},
+  pages     = {233--244},
+  doi       = {10.1016/j.powtec.2016.11.061},
+  url       = {https://doi.org/10.1016/j.powtec.2016.11.061},
+  issn      = {0032-5910},
+  publisher = {Elsevier},
+  keywords  = {CFD-DEM, GPU, fluidized bed, OpenFOAM, heterogeneous solver},
+  abstract  = {The solver couples a CPU-based OpenFOAM fluid calculation with GPU-accelerated discrete-particle dynamics for fluidized beds. It represents the established heterogeneous CFD--DEM route and helps motivate the later transition from accelerating only particle mechanics toward GPU-resident coupling and full-application optimization.}
+}
+
+@article{SweetEtAl2018GPUEulerLagrange,
+  author    = {Sweet, James and Richter, David H. and Thain, Douglas},
+  title     = {{GPU} Acceleration of Eulerian--Lagrangian Particle-Laden Turbulent Flow Simulations},
+  journal   = {International Journal of Multiphase Flow},
+  year      = {2018},
+  volume    = {99},
+  pages     = {437--445},
+  doi       = {10.1016/j.ijmultiphaseflow.2017.11.010},
+  url       = {https://doi.org/10.1016/j.ijmultiphaseflow.2017.11.010},
+  issn      = {0301-9322},
+  publisher = {Elsevier},
+  keywords  = {Euler-Lagrange, GPU, particle-laden turbulence, particle tracking, acceleration},
+  abstract  = {Lagrangian particle trajectories in turbulent flow are advanced entirely on a GPU, demonstrating the strong throughput available when very large particle populations expose independent work. The study also clarifies that one-way particle tracking does not incur the same repeated particle-to-cell moment recovery and two-way feedback required by gas--particle kinetic solvers.}
+}
+
+@inproceedings{RaoEtAl2026MatrixPIC,
+  author    = {Rao, Yizhuo and Cui, Xingjian and Xie, Jiabin and Pang, Shangzhi and Feng, Guangnan and Wei, Jinhui and Chen, Zhiguang and Lu, Yutong},
+  title     = {{Matrix-PIC}: Harnessing Matrix Outer-Product for High-Performance Particle-in-Cell Simulations},
+  booktitle = {Proceedings of the 21st European Conference on Computer Systems},
+  series    = {{EuroSys} '26},
+  year      = {2026},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/3767295.3769378},
+  url       = {https://doi.org/10.1145/3767295.3769378},
+  isbn      = {979-8-4007-2212-7},
+  keywords  = {particle-in-cell, particle sorting, particle deposition, matrix outer product, hardware co-design},
+  abstract  = {Matrix-PIC co-designs particle deposition, data layout and incremental particle sorting for matrix-capable processors. Its amortized incremental ordering mechanism and block-matrix deposition illustrate the current frontier in exploiting persistent particle locality. The managed object is a gapped particle array and the immediate objective is deposition locality, making the paper important prior art for particle-layout lifecycle management and for delimiting claims about compressed-directory lifecycle optimization.}
+}
+
+@article{KemmlerEtAl2026ExascaleFluidization,
+  author    = {Kemmler, Samuel and Artinov, Antoni and Cu{\'e}llar, Pablo and K{\"o}stler, Harald},
+  title     = {Towards Exascale Simulations of Granular Fluidization in Offshore Wind Turbine Foundations},
+  journal   = {The International Journal of High Performance Computing Applications},
+  year      = {2026},
+  doi       = {10.1177/10943420261441738},
+  url       = {https://doi.org/10.1177/10943420261441738},
+  publisher = {SAGE Publications},
+  note      = {OnlineFirst; metadata verified from the public publisher and institutional records, while the local full text was unavailable at the time of collection.},
+  keywords  = {LBM-DEM, granular fluidization, exascale, GPU, atomic operations, scaling},
+  abstract  = {A fully resolved LBM--DEM application is profiled on CPU and GPU partitions of contemporary supercomputers with strong and weak scaling to hundreds of nodes. The reported sensitivity of scaling to physical workload and the emergence of GPU atomic additions as a bottleneck reinforce the need for application-specific, end-to-end performance analysis in particle-laden flow simulation.}
+}
+
+@online{OpenFOAM10rhoPimpleFoam,
+  author  = {{OpenFOAM Foundation}},
+  title   = {\texttt{rhoPimpleFoam} Source Code in {OpenFOAM 10}},
+  year    = {2022},
+  url     = {https://github.com/OpenFOAM/OpenFOAM-10/tree/master/applications/solvers/compressible/rhoPimpleFoam},
+  urldate = {2026-07-28}
+}
+
+@article{Rusanov1962LocalLaxFriedrichs,
+  author  = {Rusanov, V. V.},
+  title   = {The Calculation of the Interaction of Non-Stationary Shock Waves with Barriers},
+  journal = {USSR Computational Mathematics and Mathematical Physics},
+  year    = {1962},
+  volume  = {1},
+  number  = {2},
+  pages   = {304--320},
+  doi     = {10.1016/0041-5553(62)90062-9}
+}
+
+@article{Harten1983HLL,
+  author  = {Harten, Amiram and Lax, Peter D. and van Leer, Bram},
+  title   = {On Upstream Differencing and {Godunov}-Type Schemes for Hyperbolic Conservation Laws},
+  journal = {SIAM Review},
+  year    = {1983},
+  volume  = {25},
+  number  = {1},
+  pages   = {35--61},
+  doi     = {10.1137/1025002}
+}
+
+@article{Kurganov2000CentralUpwind,
+  author  = {Kurganov, Alexander and Tadmor, Eitan},
+  title   = {New High-Resolution Central Schemes for Nonlinear Conservation Laws and Convection--Diffusion Equations},
+  journal = {Journal of Computational Physics},
+  year    = {2000},
+  volume  = {160},
+  number  = {1},
+  pages   = {241--282},
+  doi     = {10.1006/jcph.2000.6459}
+}
+
+@article{Einfeldt1991HLLEHLLEM,
+  author  = {Einfeldt, Bernd and Munz, Claus-Dieter and Roe, Philip L. and Sj{\"o}green, Bj{\"o}rn},
+  title   = {On {Godunov}-Type Methods near Low Densities},
+  journal = {Journal of Computational Physics},
+  year    = {1991},
+  volume  = {92},
+  number  = {2},
+  pages   = {273--295},
+  doi     = {10.1016/0021-9991(91)90211-3}
+}
+
+@article{Toro1994HLLC,
+  author  = {Toro, Eleuterio F. and Spruce, Michael and Speares, William},
+  title   = {Restoration of the Contact Surface in the {HLL}--Riemann Solver},
+  journal = {Shock Waves},
+  year    = {1994},
+  volume  = {4},
+  number  = {1},
+  pages   = {25--34},
+  doi     = {10.1007/BF01414629}
+}
+
+@article{Roe1981ApproximateRiemann,
+  author  = {Roe, Philip L.},
+  title   = {Approximate {Riemann} Solvers, Parameter Vectors, and Difference Schemes},
+  journal = {Journal of Computational Physics},
+  year    = {1981},
+  volume  = {43},
+  number  = {2},
+  pages   = {357--372},
+  doi     = {10.1016/0021-9991(81)90128-5}
+}
+
+@article{Kitamura2013SLAU2,
+  author  = {Kitamura, Keiichi and Shima, Eiji},
+  title   = {Towards Shock-Stable and Accurate Hypersonic Heating Computations: A New Pressure Flux for {AUSM}-Family Schemes},
+  journal = {Journal of Computational Physics},
+  year    = {2013},
+  volume  = {245},
+  pages   = {62--83},
+  doi     = {10.1016/j.jcp.2013.02.046}
+}
+
+@article{Chakravarthy2014SLAU22,
+  author  = {Chakravarthy, Kalyana and Chakraborty, Debasis},
+  title   = {Modified {SLAU2} Scheme with Enhanced Shock Stability},
+  journal = {Computers \& Fluids},
+  year    = {2014},
+  volume  = {100},
+  pages   = {176--184},
+  doi     = {10.1016/j.compfluid.2014.04.015}
+}
+
+@article{Smagorinsky1963LES,
+  author  = {Smagorinsky, Joseph},
+  title   = {General Circulation Experiments with the Primitive Equations. I. The Basic Experiment},
+  journal = {Monthly Weather Review},
+  year    = {1963},
+  volume  = {91},
+  number  = {3},
+  pages   = {99--164},
+  doi     = {10.1175/1520-0493(1963)091<0099:GCEWTP>2.3.CO;2},
+  url     = {https://journals.ametsoc.org/view/journals/mwre/91/3/1520-0493_1963_091_0099_gcewtp_2_3_co_2.xml}
+}
+
+@article{NicoudDucros1999WALE,
+  author  = {Nicoud, Franck and Ducros, Fr{\'e}d{\'e}ric},
+  title   = {Subgrid-Scale Stress Modelling Based on the Square of the Velocity Gradient Tensor},
+  journal = {Flow, Turbulence and Combustion},
+  year    = {1999},
+  volume  = {62},
+  number  = {3},
+  pages   = {183--200},
+  doi     = {10.1023/A:1009995426001},
+  url     = {https://link.springer.com/article/10.1023/A:1009995426001}
+}
+
+@article{Menter1994SST,
+  author  = {Menter, Florian R.},
+  title   = {Two-Equation Eddy-Viscosity Turbulence Models for Engineering Applications},
+  journal = {AIAA Journal},
+  year    = {1994},
+  volume  = {32},
+  number  = {8},
+  pages   = {1598--1605},
+  doi     = {10.2514/3.12149},
+  url     = {https://doi.org/10.2514/3.12149}
+}
+
+@article{SimonMandal2018HLLCADC,
+  author  = {Simon, Sangeeth and Mandal, J. C.},
+  title   = {A Cure for Numerical Shock Instability in HLLC Riemann Solver Using Antidiffusion Control},
+  journal = {Computers \& Fluids},
+  year    = {2018},
+  volume  = {174},
+  pages   = {144--166},
+  doi     = {10.1016/j.compfluid.2018.07.001},
+  url     = {https://doi.org/10.1016/j.compfluid.2018.07.001}
+}
+
+@article{SchillerNaumann1933,
+  author  = {Schiller, L. and Naumann, A.},
+  title   = {{\"U}ber die grundlegenden Berechnungen bei der Schwerkraftaufbereitung},
+  journal = {VDI Zeitschrift},
+  year    = {1933},
+  volume  = {77},
+  number  = {12},
+  pages   = {318--320},
+  url     = {https://ndlsearch.ndl.go.jp/books/R100000136-I1570854176037493120}
+}
+
+@book{Gidaspow1994MultiphaseFlow,
+  author    = {Gidaspow, Dimitri},
+  title     = {Multiphase Flow and Fluidization: Continuum and Kinetic Theory Descriptions},
+  publisher = {Academic Press},
+  year      = {1994},
+  doi       = {10.1016/C2009-0-21244-X},
+  url       = {https://doi.org/10.1016/C2009-0-21244-X}
+}
+
+@article{RanzMarshall1952,
+  author  = {Ranz, W. E. and Marshall, W. R.},
+  title   = {Evaporation from Drops. Part I},
+  journal = {Chemical Engineering Progress},
+  year    = {1952},
+  volume  = {48},
+  number  = {3},
+  pages   = {141--146},
+  url     = {https://hero.epa.gov/reference/759740/}
+}
+
+% --- Missing references required by current manuscript ---
+
+@article{Dupays2002TwoPhaseSRM,
+  author = {Dupays, Jo{\"e}l},
+  title   = {Two-Phase Unsteady Flow in Solid Rocket Motors},
+  journal = {Aerospace Science and Technology},
+  year    = {2002},
+  volume  = {6},
+  pages   = {413--422},
+  doi     = {10.1016/S1270-9638(02)01182-3},
+  url     = {https://doi.org/10.1016/S1270-9638(02)01182-3}
+}
+
+@article{LiEtAl2019ParticleSizeSRM,
+  author  = {Li, Ziyan and Wang, Ningfei and Shi, Baolu and Li, Shipeng and Yang, Rongjie},
+  title   = {Effects of Particle Size on Two-Phase Flow Loss in Aluminized Solid Rocket Motors},
+  journal = {Acta Astronautica},
+  year    = {2019},
+  volume  = {159},
+  pages   = {33--40},
+  doi     = {10.1016/j.actaastro.2019.03.022},
+  url     = {https://doi.org/10.1016/j.actaastro.2019.03.022}
+}
+
+@article{BaiEtAl2026BinaryAlumina,
+  author  = {Bai, Yanjun and Li, Qiang and Cheng, Shihui and He, Zhipeng and Li, Jiang},
+  title   = {An Experimental Investigation on the Collision Characteristics of Binary High-Temperature Alumina Droplets},
+  journal = {Experimental Thermal and Fluid Science},
+  year    = {2026},
+  volume  = {174},
+  pages   = {111719},
+  doi     = {10.1016/j.expthermflusci.2026.111719},
+  url     = {https://doi.org/10.1016/j.expthermflusci.2026.111719}
+}
+
+@article{LiuEtAl2018AblationModes,
+  author  = {Liu, Yang and Guan, Yiwen and Li, Jiang and Liu, Peijin and Zhang, Xiangyu},
+  title   = {Insulator Ablation Modes in Different Impact Conditions of Alumina Droplets onto Wall Surfaces},
+  journal = {Acta Astronautica},
+  year    = {2018},
+  volume  = {153},
+  pages   = {138--145},
+  doi     = {10.1016/j.actaastro.2018.10.032},
+  url     = {https://doi.org/10.1016/j.actaastro.2018.10.032}
+}
+
+@article{GuanEtAl2021DepositHeatTransfer,
+  author  = {Guan, Yiwen and Li, Jiang and Liu, Yang and Yan, Ning},
+  title   = {Deposits Evolution and Its Heat Transfer Characteristics Research in Solid Rocket Motor},
+  journal = {Applied Thermal Engineering},
+  year    = {2021},
+  volume  = {184},
+  pages   = {116266},
+  doi     = {10.1016/j.applthermaleng.2020.116266},
+  url     = {https://doi.org/10.1016/j.applthermaleng.2020.116266}
+}
+
+@article{LiEtAl2020DropletWallHeat,
+  author  = {Li, Chao and Wu, Guanjie and Li, Mengzhe and Hu, Chunbo and Wei, Jinjia},
+  title   = {A Heat Transfer Model for Aluminum Droplet/Wall Impact},
+  journal = {Aerospace Science and Technology},
+  year    = {2020},
+  volume  = {97},
+  pages   = {105639},
+  doi     = {10.1016/j.ast.2019.105639},
+  url     = {https://doi.org/10.1016/j.ast.2019.105639}
+}
+
+@article{MaEtAl2021DropletWall,
+  author  = {Ma, Zhiwei and Wei, Zhijun and Feng, Ying and Wang, Chao and Dong, Wei and Wang, Ningfei and Shi, Baolu},
+  title   = {Experimental Study on the Collision Behaviors of Micron-Sized Aluminum Droplets with Solid Wall in High Temperature Burned Gas},
+  journal = {Aerospace Science and Technology},
+  year    = {2021},
+  volume  = {115},
+  pages   = {106791},
+  doi     = {10.1016/j.ast.2021.106791},
+  url     = {https://doi.org/10.1016/j.ast.2021.106791}
+}
+
+@article{LiEtAl2023CollisionModel,
+  author  = {Li, Kang and Li, Jiang and Zhu, Gen and He, Zhipeng},
+  title   = {Research on the Collision Model of High-Temperature Alumina Droplets with Cold Wall for Solid Rocket Motors},
+  journal = {Aerospace Science and Technology},
+  year    = {2023},
+  volume  = {133},
+  pages   = {108126},
+  doi     = {10.1016/j.ast.2023.108126},
+  url     = {https://doi.org/10.1016/j.ast.2023.108126}
+}
+
+@article{ZhuEtAl2024WallTemperature,
+  author  = {Zhu, Gen and Hu, Yupeng and Wu, Song},
+  title   = {Experiment and Model Study of Rebound/Adhesion Characteristics of Alumina Droplets Colliding with Walls at Different Temperatures},
+  journal = {Acta Astronautica},
+  year    = {2024},
+  volume  = {217},
+  pages   = {246--254},
+  doi     = {10.1016/j.actaastro.2024.01.028},
+  url     = {https://doi.org/10.1016/j.actaastro.2024.01.028}
+}
+
+@online{XuUGKSPrograms2026,
+  author  = {Xu, Kun},
+  title   = {Programs---including UGKS codes},
+  year    = {2026},
+  url     = {https://www.math.hkust.edu.hk/~makxu/},
+  urldate = {2026-08-18},
+  note    = {Personal academic webpage, Hong Kong University of Science and Technology}
+}
+
+@article{HaoEtAl2022ParticleRadiationSRM,
+  author  = {Hao, Xuefan and Zhang, Hu and Hou, Xiao and Tang, Guihua},
+  title   = {Radiative properties of alumina/aluminum particles and influence on radiative heat transfer in solid rocket motor},
+  journal = {Chinese Journal of Aeronautics},
+  year    = {2022},
+  volume  = {35},
+  number  = {2},
+  pages   = {98--116},
+  doi     = {10.1016/j.cja.2021.05.024}
+}
+
+@article{Kamps2020GraphiteNozzleErosion,
+  author  = {Kamps, Landon and Hirai, Shota and Sakurai, Kazuhito and Viscor, Tor and Saito, Yuji and Guan, Raymond and Isochi, Hikaru and Adachi, Naoto and Itoh, Mitsunori and Nagata, Harunori},
+  title   = {Investigation of Graphite Nozzle Erosion in Hybrid Rockets Using Oxygen/High-Density Polyethylene},
+  journal = {Journal of Propulsion and Power},
+  year    = {2020},
+  volume  = {36},
+  number  = {3},
+  pages   = {423--434},
+  doi     = {10.2514/1.B37568}
+}
+
+@article{GoutierEtAl2011SplatDiagnostics,
+  author  = {Goutier, Simon and Vardelle, Michel and Fauchais, Pierre},
+  title   = {Last Developments in Diagnostics to Follow Splats Formation During Plasma Spraying},
+  journal = {Journal of Physics: Conference Series},
+  year    = {2011},
+  volume  = {275},
+  number  = {1},
+  pages   = {012003},
+  doi     = {10.1088/1742-6596/275/1/012003}
+}
+
+@article{LiuEtAl2025MaximumSpreading,
+  author  = {Liu, Lihui and Cai, Guobiao and Wang, Weizong and He, Bijiao and Tsai, Peichun Amy},
+  title   = {On the Maximum Spreading of Viscous Droplets Impacting Flat Solid Surfaces},
+  journal = {Journal of Fluid Mechanics},
+  year    = {2025},
+  volume  = {1018},
+  pages   = {A42},
+  doi     = {10.1017/jfm.2025.10550}
+}
+
+@article{OukachEtAl2012AluminaTCR,
+  author  = {Oukach, Soufiane and Pateyron, Bernard and Hamdi, Hassan and El Ganaoui, Mohammed},
+  title   = {Effect of Thermal Contact Resistance on Alumina Molten Particle Impacting onto a Metal Substrate},
+  journal = {Defect and Diffusion Forum},
+  year    = {2012},
+  volume  = {326--328},
+  pages   = {482--487},
+  doi     = {10.4028/www.scientific.net/DDF.326-328.482}
+}
+
+@article{SunEtAl2024MoltenAlumina,
+  author  = {Sun, Yifan and Takatani, Tomoya and Muta, Hiroaki and Fujieda, Shun and Kondo, Toshiki and Kikuchi, Shin and Kargl, Florian and Ohishi, Yuji},
+  title   = {Thermophysical Properties of Dense Molten Al2O3 Determined by Aerodynamic Levitation},
+  journal = {International Journal of Thermophysics},
+  year    = {2024},
+  volume  = {45},
+  number  = {1},
+  pages   = {11},
+  doi     = {10.1007/s10765-023-03302-2}
+}
+
+@article{ParadisEtAl2004AluminaThermophysics,
+  author  = {Paradis, Paul-Francois and Ishikawa, Takehiko and Saita, Yutaka and Yoda, Shinichi},
+  title   = {Non-Contact Thermophysical Property Measurements of Liquid and Undercooled Alumina},
+  journal = {Japanese Journal of Applied Physics},
+  year    = {2004},
+  volume  = {43},
+  number  = {4A},
+  pages   = {1496--1500},
+  doi     = {10.1143/JJAP.43.1496}
+}
+
+@article{DhimanEtAl2007SplatMorphology,
+  author  = {Dhiman, Rajeev and McDonald, Andr{\'e} G. and Chandra, Sanjeev},
+  title   = {Predicting Splat Morphology in a Thermal Spray Process},
+  journal = {Surface and Coatings Technology},
+  year    = {2007},
+  volume  = {201},
+  number  = {18},
+  pages   = {7789--7801},
+  doi     = {10.1016/j.surfcoat.2007.03.010}
+}
+
+@book{Lamb1932Hydrodynamics,
+  author    = {Lamb, Horace},
+  title     = {Hydrodynamics},
+  edition   = {6},
+  publisher = {Cambridge University Press},
+  address   = {Cambridge},
+  year      = {1932}
+}
+
+@book{deGennesEtAl2004Wetting,
+  author    = {de Gennes, Pierre-Gilles and Brochard-Wyart, Fran{\c{c}}oise and Qu{\'e}r{\'e}, David},
+  title     = {Capillarity and Wetting Phenomena: Drops, Bubbles, Pearls, Waves},
+  publisher = {Springer},
+  address   = {New York},
+  year      = {2004},
+  doi       = {10.1007/978-0-387-21656-0}
+}
+
+@book{CarslawJaeger1959Conduction,
+  author    = {Carslaw, Horatio Scott and Jaeger, John Conrad},
+  title     = {Conduction of Heat in Solids},
+  edition   = {2},
+  publisher = {Clarendon Press},
+  address   = {Oxford},
+  year      = {1959}
+}
+
+@article{LiuEtAl2025IHTP,
+  author  = {Liu, Shashi and Li, Wenbin and Hao, Xuefan and Hou, Xiao and Feng, Xiping},
+  title   = {An inverse prediction and experimental study for the internal insulator boundary conditions of solid rocket motor},
+  journal = {International Journal of Thermal Sciences},
+  volume  = {218},
+  pages   = {110096},
+  year    = {2025},
+  doi     = {10.1016/j.ijthermalsci.2025.110096}
+}
+
+@article{LiuEtAl2025RadiativeThermal,
+  author  = {Liu, Shashi and Liu, Changmeng and Hou, Xiao},
+  title   = {Numerical simulation and experimental study of radiative thermal environment in solid rocket motors based on Fourier feature physics-informed neural networks},
+  journal = {Applied Thermal Engineering},
+  volume  = {280},
+  pages   = {128001},
+  year    = {2025},
+  doi     = {10.1016/j.applthermaleng.2025.128001}
+}
+
+@article{LiuEtAl2026NonequilibriumHeatTransfer,
+  author  = {Liu, Shashi and Liu, Changmeng and Hou, Xiao},
+  title   = {Characterization of nonequilibrium heat transfer of high-Stokes-number alumina droplets based on a conservative wall deposition scheme},
+  journal = {International Journal of Thermal Sciences},
+  volume  = {228},
+  pages   = {110980},
+  year    = {2026},
+  doi     = {10.1016/j.ijthermalsci.2026.110980}
+}
+
+@article{EscureEtAl2003AluminaImpact,
+  author  = {Escure, C. and Vardelle, M. and Fauchais, P.},
+  title   = {Experimental and theoretical study of the impact of alumina droplets on cold and hot substrates},
+  journal = {Plasma Chemistry and Plasma Processing},
+  year    = {2003},
+  volume  = {23},
+  number  = {2},
+  pages   = {185--221},
+  doi     = {10.1023/A:1022976914185}
+}
+
+@article{BianchiEtAl1997CeramicSplats,
+  author  = {Bianchi, L. and Denoirjean, A. and Blein, F. and Fauchais, P.},
+  title   = {Microstructural investigation of plasma-sprayed ceramic splats},
+  journal = {Thin Solid Films},
+  year    = {1997},
+  volume  = {299},
+  number  = {1--2},
+  pages   = {125--135},
+  doi     = {10.1016/S0040-6090(96)09307-8}
+}
+
+@article{McDonaldEtAl2007ThermalContactResistance,
+  author  = {McDonald, Andr{\'e} and Moreau, Christian and Chandra, Sanjeev},
+  title   = {Thermal contact resistance between plasma-sprayed particles and flat surfaces},
+  journal = {International Journal of Heat and Mass Transfer},
+  year    = {2007},
+  volume  = {50},
+  number  = {9--10},
+  pages   = {1737--1749},
+  doi     = {10.1016/j.ijheatmasstransfer.2006.10.022}
+}
+
+@article{BanariEtAl2021CollisionResuspension,
+  author  = {Banari, Amir and Henry, Christophe and Eidt, Rafael Henrique Fank and Lorenz, Pierre and Zimmer, Klaus and Hampel, Uwe and Lecrivain, Gregory},
+  title   = {Evidence of collision-induced resuspension of microscopic particles from a monolayer deposit},
+  journal = {Physical Review Fluids},
+  year    = {2021},
+  volume  = {6},
+  number  = {8},
+  pages   = {L082301},
+  doi     = {10.1103/PhysRevFluids.6.L082301}
+}
+
+@article{RondeauEtAl2021CollisionResuspension,
+  author  = {Rondeau, Anthony and Peillon, Samuel and Vidales, Ana M. and Benito, Jesica and U{\~n}ac, Rodolfo O. and Sabroux, Jean-Christophe and Gensdarmes, Fran{\c{c}}ois},
+  title   = {Evidence of inter-particles collision effect in airflow resuspension of poly-dispersed non-spherical tungsten particles in monolayer deposits},
+  journal = {Journal of Aerosol Science},
+  year    = {2021},
+  volume  = {154},
+  pages   = {105735},
+  doi     = {10.1016/j.jaerosci.2020.105735}
+}
+
+@article{VillagranEtAl2025CollisionResuspension,
+  author  = {Villagr{\'a}n Olivares, M. C. and U{\~n}ac, R. O. and Vidales, A. M. and Benito, J. G.},
+  title   = {The role of particle collisions in enhancing resuspension},
+  journal = {Journal of Aerosol Science},
+  year    = {2025},
+  volume  = {190},
+  pages   = {106666},
+  doi     = {10.1016/j.jaerosci.2025.106666}
+}
